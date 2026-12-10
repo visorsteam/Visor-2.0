@@ -1,0 +1,6 @@
+{
+  "name": "SiVA ERP — Acesso e Conexão",
+  "description": "Sistema integrado de gestão empresarial SiVA: autenticação por perfil, licenciamento, configuração de conexão à base de dados e controlo de sessão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
